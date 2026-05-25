@@ -14,7 +14,7 @@ public class DBConnection {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			
 			con =DriverManager.getConnection("jdbc:mysql://localhost:3306/jwd68","root","root");
-			//System.out.println("con : "+con);
+			System.out.println("con : "+con);
 		} catch (ClassNotFoundException e) {
 			System.out.println("Driver error : "+e.getMessage());
 		} catch (SQLException e) {
